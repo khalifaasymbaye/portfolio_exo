@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Portfolio</title>
+</head>
+<body>
+
+    <!-- Header + Navigation -->
+    <header>
+        <h1>Bienvenue sur mon Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#work">Travail</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Accueil -->
+    <section id="home">
+        <h2>Accueil</h2>
+        <p>Bienvenue sur mon site personnel.</p>
+    </section>
+
+    <!-- Section About -->
+    <section id="about">
+        <h2>À propos de moi</h2>
+        <p>Je suis développeur web passionné par la technologie.</p>
+
+        <!-- Liste -->
+        <h3>Mes compétences :</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
+
+    <!-- Section Work -->
+    <section id="work">
+        <h2>Mes travaux</h2>
+
+        <!-- Tableau -->
+        <table border="1">
+            <tr>
+                <th>Projet</th>
+                <th>Année</th>
+            </tr>
+            <tr>
+                <td>Site e-commerce</td>
+                <td>2024</td>
+            </tr>
+            <tr>
+                <td>Application mobile</td>
+                <td>2025</td>
+            </tr>
+        </table>
+
+        <!-- Vidéo -->
+        <h3>Présentation vidéo</h3>
+        <video width="320" controls>
+            <source src="video.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+    </section>
+
+    <!-- Section CV -->
+    <section id="cv">
+        <h2>Mon CV</h2>
+        <p>Téléchargez mon CV :</p>
+        <a href="cv.pdf">CV de KASM1 .pdf</a>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+
+        <form>
+            <label>Nom :</label><br>
+            <input type="text" name="nom"><br><br>
+
+            <label>Email :</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Message :</label><br>
+            <textarea name="message"></textarea><br><br>
+
+            <input type="submit" value="Envoyer">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Mon Portfolio - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
